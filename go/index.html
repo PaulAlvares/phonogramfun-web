@@ -239,7 +239,7 @@
     ? IOS_BASE + '?pt=' + encodeURIComponent(APPLE_PT) + '&ct=' + encodeURIComponent(src) + '&mt=8'
     : IOS_BASE + '?src=' + encodeURIComponent(src);
   // Play Install Referrer format: the referrer value is itself URL-encoded.
-  var playUrl = PLAY_BASE + '&referrer=' + encodeURIComponent('utm_source=' + src + '&utm_medium=bio');
+  var playUrl = PLAY_BASE + '&referrer=' + encodeURIComponent('utm_source=' + src + '&utm_medium=' + (src.indexOf('learn-') === 0 ? 'learn' : 'bio'));
 
   var ua = navigator.userAgent || '';
   var isAndroid = /Android/i.test(ua);
