@@ -367,3 +367,9 @@ a{color:inherit;border:0!important}
 .linklist a:hover{background:var(--pri);color:#fff}
 .read .wchips li::before,.read .fc-grid li::before{content:none!important;display:none!important}
 @media print{.read .wchips.paper{gap:3mm}.read .wchips.paper li{font-size:17pt;padding:1mm 9px}.read .wchips.paper .pn{font-size:8pt}}
+
+/* topic-matched app line above the hero store buttons (2026-12) */
+.ahero .cta-line{margin:24px 0 0;font-weight:800;font-size:17px;line-height:1.45;color:var(--ink);max-width:46ch}
+.ahero .cta-line+.cta-row{margin-top:14px}
+.read .note.quick{background:var(--pri-soft)}
+.read .note.quick .lab{background:var(--pri);color:#fff}
